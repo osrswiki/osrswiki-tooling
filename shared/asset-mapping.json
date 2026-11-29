@@ -57,7 +57,8 @@
             "js/article_image_lazy.js",
             "js/first_viewport_assets.js",
             "js/article_audio_player.js",
-            "js/osrs_article_tooltips.js"
+            "js/osrs_article_tooltips.js",
+            "js/osrs_article_media_viewer.js"
           ],
           "target_dir": "web",
           "description": "WebView-specific JavaScript files"
@@ -151,6 +152,7 @@
       "web/mobile_article_polish.js",
       "web/article_audio_player.js",
       "web/osrs_article_tooltips.js",
+      "web/osrs_article_media_viewer.js",
       "web/switch_infobox_styles.css",
       "web/ge_charts_init.js",
       "web/chart.umd.min.js",
